@@ -143,6 +143,9 @@ safety concerns come into play when using agents to generate code (see below).
 hallucination rate
 - common AI testing approaches: comparing outputs from different models, 
 different prompts, RAG configurations.
+-common ideation approaches: using iterative prompting to research an 
+unfamiliar problem or solution space, requesting references for further 
+research, and using one model to evaluate the judgment of another model.
 - Your scientific judgment is the quality gate, not the AI's confidence
 
 #### Verification and testing
@@ -150,6 +153,9 @@ different prompts, RAG configurations.
 - Writing tests for AI-generated code
 - "You used to test your own code because you knew where you cut corners. 
   Now you test AI code because you don't know where it did."
+- test-first approaches: designing test cases before asking AI to generate
+code, using AI to enumarate edge cases, and instructing AI to document its 
+changes to facilitate human review
 - Connection to stochastic nature: you can't take output on faith because 
   the process is non-deterministic
 
@@ -215,8 +221,6 @@ can be, the better.
   coding standards, or approaches to use (or avoid)
 - Output format: specifying what you want back — a function, a class, 
   a test, a diff, an explanation
-- These techniques matter more for chat and less for agents, where 
-  context documents and skills handle much of this automatically
 
 #### Project-level context documents (CLAUDE.md, AGENTS.md)
 - Creating persistent context that the AI reads automatically
@@ -241,6 +245,8 @@ can be, the better.
 - When to /clear, /compact, or start a new conversation
 - Signs that the context is getting stale or confused
 - Strategies for long-running tasks that exceed the context window
+- problem decomposition: breaking a large task into well-defined subtasks as 
+a way to manage the context and keep problems tractable
 - The practical tension: more context costs more tokens but produces 
   better results
 
@@ -318,6 +324,10 @@ Commands, file edits, and deletions all deserve a pause.
 - Practical safety: Git as your undo button; Work on a branch: if the agent
  makes a mess, you can discard it cleanly.
 
+ *See Also: Agent skills: MCP servers provide the data and tool access, while
+ skills provide the domain knowledge and conventions that tell the agent
+ how to use them effectively.*
+
 --- 
 
 ### Agent Skills and Plugins
@@ -351,6 +361,8 @@ Commands, file edits, and deletions all deserve a pause.
 - Potential for cross-lab and community plugin development
 - Connection to open-source scientific software practices
 
+*See also: Model Context Protocol (MCP): skills encode how to work in your 
+domain, while MCP provides access to the external data and tools*
 ---
 
 ### Reproducibility in an AI-Assisted World

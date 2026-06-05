@@ -71,6 +71,9 @@ instance/
 # Sphinx documentation
 docs/_build/
 
+# MyST / Jupyter Book build output
+_build/
+
 # PyBuilder
 .pybuilder/
 target/
@@ -205,3 +208,6 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Episode review reports
+episodes/review/

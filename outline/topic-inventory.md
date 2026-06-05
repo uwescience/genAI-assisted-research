@@ -585,25 +585,6 @@ rather than building this curriculum ourselves.
 
 ---
 
-## User Personas
-
-*(To be developed as separate documents — see GitHub Issues)*
-
-Personas should represent the range of our UW audience and inform all 
-curriculum development. Each persona should have: name, field, career 
-stage, Python comfort level, current AI tool usage, motivation for 
-attending, primary concern/anxiety, and what success looks like for them.
-
-Suggested personas to develop:
-- Early-career PhD student, physical sciences, Python-comfortable, 
-  AI-curious
-- Mid-career faculty, biology/social science, R user, AI-skeptical
-- Postdoc, quantitative social science, uses AI for writing but not code
-- Research software engineer, already uses Copilot/Claude Code
-- Graduate student, CS-adjacent, very comfortable with AI tools
-
----
-
 ## Delivery Method Notes
 
 *(For team discussion — not prescriptive)*

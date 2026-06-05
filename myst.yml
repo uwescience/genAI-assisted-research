@@ -1,0 +1,24 @@
+version: 1
+project:
+  title: "AI Assisted Research Software Development"
+  license: CC-BY-4.0
+  authors:
+    - name: "Anthony Arendt"
+    - name: "Joe Hellerstein"
+  toc:
+    - file: index.md
+    - file: episodes/01-how-llms-actually-work.md
+    - file: episodes/02-the-landscape-of-ai-coding-tools.md
+    - file: episodes/03-the-evaluate-iterate-loop.md
+    - file: episodes/04-version-control-as-safety-net.md
+    - file: episodes/05-things-to-watch-out-for.md
+    - file: episodes/06-why-context-is-everything.md
+    - file: episodes/07-prompting-techniques-that-improve-results.md
+    - file: episodes/08-project-level-context-documents-claudemd-agentsmd.md
+    - file: episodes/09-verification-and-testing.md
+    - file: episodes/10-process-reproducibility-vs-output-reproducibility.md
+    - file: episodes/11-data-privacy-and-institutional-compliance.md
+    - file: episodes/12-drawing-your-own-lines-personal-ai-use-policy.md
+site:
+  template: book-theme
+  title: "AI Assisted Research Software Development"
